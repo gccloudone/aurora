@@ -28,7 +28,7 @@ Le terme « concepteur de solutions » englobe à la fois les utilisateurs tradi
 
 ### Services horizontaux
 
-Services partagés et prêts pour l'entreprise, exploités de façon centralisée au sein d'Aurora et offerts à l'ensemble des ministères, plutôt que d'être conçus et maintenus séparément par chaque équipe. Ces services (p. ex., Artifactory, Vault, GitLab, Backstage, Argo CD) réduisent le dédoublement tout en fournissant des composantes de base sécurisées et conformes pour le développement de solutions.
+Services partagés et prêts pour l'entreprise, exploités de façon centralisée au sein d'Aurora et offerts à l'ensemble des ministères, plutôt que d'être conçus et maintenus séparément par chaque équipe. Ces services (p. ex., Artifactory, Vault, GitLab, Backstage, Argo CD) réduisent le dédoublement tout en fournissant des composants de base sécurisées et conformes pour le développement de solutions.
 
 ### Développeur citoyen
 
@@ -46,4 +46,4 @@ Le soutien opérationnel couvre la gestion et l'entretien quotidiens de la plate
 
 ### Soutien aux applications
 
-Le soutien aux applications vise à aider les équipes d'application dans des domaines qui débordent des composantes de base de la plateforme. Cela comprend le soutien à la configuration de l'intégration et du déploiement continus (CI/CD), à la gestion des chartes Helm, aux conseils en matière d'architecture d'application et aux tâches connexes. Toutes les demandes de soutien aux applications sont également soumises par l'entremise de Helix.
+Le soutien aux applications vise à aider les équipes d'application dans des domaines qui débordent des composants de base de la plateforme. Cela comprend le soutien à la configuration de l'intégration et du déploiement continus (CI/CD), à la gestion des graphiques Helm, aux conseils en matière d'architecture d'application et aux tâches connexes. Toutes les demandes de soutien aux applications sont également soumises par l'entremise de Helix.

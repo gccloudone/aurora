@@ -1,5 +1,5 @@
 ---
-title: "Onboarding"
+title: "Intégration"
 date: 2025-11-15
 draft: false
 showToc: true
@@ -9,7 +9,7 @@ disableCharacterlimit: true
 
 Ce document décrit comment vous intégrer au cluster AKS géré par Aurora.
 
-Il est rédigé comme une source d’information unique. Toutes les valeurs sensibles ou propres à un ministère vous seront fournies séparément par un canal sécurisé et chiffré. Ce document utilise des espaces réservés (placeholders) pour indiquer où ces valeurs doivent être insérées.
+Il est rédigé comme une source d’information unique. Toutes les valeurs sensibles ou propres à un ministère vous seront fournies séparément par un canal sécurisé et chiffré. Ce document utilise des espaces réservés pour indiquer où ces valeurs doivent être insérées.
 
 ## Avant de commencer
 
@@ -20,10 +20,10 @@ Insérez ces valeurs à l’endroit indiqué par les espaces réservés dans ce 
 
 Installez les outils suivants avant de commencer :
 
-- `az`: Azure CLI pour l’authentification et la gestion des ressources Azure.
-- `kubectl`: Outil CLI pour interagir avec le cluster Kubernetes.
-- `k9s`: Optionnel, mais recommandé. Interface terminal pour explorer les ressources du cluster.
-- `freelens`: Optionnel, mais recommandé. Client graphique pour visualiser et gérer les clusters Kubernetes.
+- `az` : Azure CLI pour l’authentification et la gestion des ressources Azure.
+- `kubectl` : Outil CLI pour interagir avec le cluster Kubernetes.
+- `k9s` : Facultatif, mais recommandé. Interface terminal pour explorer les ressources du cluster.
+- `freelens` : Facultatif, mais recommandé. Client graphique pour visualiser et gérer les clusters Kubernetes.
 
 ## Ouvrir une session dans Azure
 
@@ -38,11 +38,11 @@ Une fenêtre de navigateur s’ouvrira, où vous pourrez entrer le code d’acc�
 Si votre ministère utilise des chemins d’accès gérés par SPC, ouvrez une session à partir d’un environnement approuvé.
 SPC prend actuellement en charge :
 
-- JumpBox
+- Serveur de rebond (JumpBox)
 - Azure Virtual Desktop (AVD)
 - Chemins d’accès authentifiés F5
 
-Ces environnements offrent le pairage réseau et le routage requis pour Aurora.
+Ces environnements offrent l’appairage réseau et le routage requis pour Aurora.
 
 Vérifiez l’abonnement actif :
 
@@ -57,7 +57,7 @@ az account set --subscription "<INSERT_SUBSCRIPTION_NAME>"
 ### Pourquoi ces chemins d’accès sont requis
 
 Les clusters Aurora fonctionnent dans la zone d’atterrissage sécurisée d’entreprise (ESLZ) de SPC.
-L’accès au plan de contrôle et aux groupes de nœuds est restreint par des règles de pare-feu, des points de terminaison privés et du peering VNet.
+L’accès au plan de contrôle et aux pools de nœuds est restreint par des règles de pare-feu, des points de terminaison privés et de l’appairage VNet.
 
 Les chemins d’accès approuvés assurent :
 
@@ -66,7 +66,7 @@ Les chemins d’accès approuvés assurent :
 - Des contrôles cohérents d’identité et de journalisation
 - Une surface opérationnelle contrôlée et traçable
 
-L’utilisation d’AVD, d’un JumpBox ou d’un chemin d’accès authentifié F5 garantit que votre session se situe à l’intérieur du périmètre réseau de confiance avec la connectivité appropriée.
+L’utilisation d’AVD, d’un serveur de rebond ou d’un chemin d’accès authentifié F5 garantit que votre session se situe à l’intérieur du périmètre réseau de confiance avec la connectivité appropriée.
 
 ## Obtenir les informations d’accès AKS
 
@@ -95,7 +95,7 @@ kubectl get nodes
 kubectl get ns
 ```
 
-Si les deux commandes retournent des résultats sans erreurs, votre intégration est complétée avec succès.
+Si les deux commandes retournent des résultats sans erreur, votre intégration est réussie.
 
 ## ArgoCD dans Aurora
 
@@ -173,7 +173,7 @@ Vous pouvez aussi nous joindre via notre canal Microsoft Teams :
 
 ### Signalement d’incidents et de problèmes
 
-Pour les problèmes opérationnels, interruptions ou incidents, veuillez soumettre un billet dans l’outil ITSM de SPC (Remedy) :
+Pour les problèmes opérationnels, interruptions ou incidents, veuillez soumettre un billet dans l’outil ITSM de SPC (Helix, anciennement Remedy) :
 
 - https://smartit.prod.global.gc.ca/smartit/app/#/create/incident
 
