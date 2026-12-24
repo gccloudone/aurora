@@ -1,6 +1,6 @@
 ---
-title: "Guide de l'Équipe"
-linkTitle: "Guide de l'Équipe"
+title: "Guide de l’équipe"
+linkTitle: "Guide de l’équipe"
 weight: 5
 date: 2025-01-01
 draft: false
