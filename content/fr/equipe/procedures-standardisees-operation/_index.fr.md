@@ -1,6 +1,6 @@
 ---
-title: "Procédures Standardisées d'Opération"
-linkTitle: "Procédures Standardisées d'Opération"
+title: "Procédures opératoires normalisées"
+linkTitle: "Procédures opératoires normalisées"
 weight: 5
 aliases: ["/fr/equipe/pso/"]
 date: 2025-01-01
@@ -8,7 +8,7 @@ draft: false
 translationKey: "standard-operating-procedures"
 ---
 
-L'initiative Aurora englobe plusieurs équipes, environnements et responsabilités. Pour garder notre travail cohérent, nous maintenons un ensemble de **Procédures Opératoires Standard (POS)** qui couvrent les flux de travail courants, les conventions techniques et les pratiques de collaboration.
+L'initiative Aurora englobe plusieurs équipes, environnements et responsabilités. Pour garder notre travail cohérent, nous maintenons un ensemble de **procédures opératoires normalisées (POS)** qui couvrent les flux de travail courants, les conventions techniques et les pratiques de collaboration.
 
 Ce sont nos façons de travailler convenues, des ingénieurs de plateforme aux départements partenaires, afin que tout le monde partage la même compréhension de notre fonctionnement. Parcourez les procédures ci-dessous et choisissez celle qui correspond à ce sur quoi vous travaillez.
 

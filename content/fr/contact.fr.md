@@ -9,7 +9,7 @@ disableCharacterlimit: true
 
 ## Signaler un incident ?
 
-Signalez les incidents ou les problèmes au moyen de l'outil GITS de SPC, <gcds-link external href="https://smartit.prod.global.gc.ca/smartit/app/#/create/incident">Remedy</gcds-link>, en réglant le groupe de soutien à **20814 GCCO Aurora/Aurore SIUGC**. Nous **encourageons fortement** les clients à signaler les incidents au moyen de Remedy. Le soutien direct aux clients est offert du lundi au vendredi, de 9 h à 17 h (HE).
+Signalez les incidents ou les problèmes au moyen de l’outil ITSM de SPC, <gcds-link external href="https://smartit.prod.global.gc.ca/smartit/app/#/create/incident">Helix</gcds-link> (anciennement Remedy), en sélectionnant le groupe de soutien **20814 GCCO Aurora/Aurore SIUGC**. Nous **encourageons fortement** les clients à signaler les incidents au moyen de Helix. Le soutien direct aux clients est offert du lundi au vendredi, de 9 h à 17 h (HE).
 
 ## Comment s'impliquer dans notre communauté
 

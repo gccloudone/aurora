@@ -2,27 +2,27 @@
 
 # main menu
 [[main]]
-name = "Service infonuagique unifié du GC: Aurore"
+name = "Service infonuagique unifié du GC : Aurore"
 pageRef = "/"
 weight = 1
-identifier = "acceuil"
+identifier = "accueil"
 [main.params]
 slot = "home"
 
 [[main]]
-name = "Plate-forme"
+name = "Plateforme"
 pageRef = "/platform"
 weight = 5
 
 # [[main]]
 # name = "Proposition"
-# parent = "Plate-forme"
+# parent = "Plateforme"
 # pageRef = "/fr/proposition"
 # weight = 7
 
 [[main]]
 name = "Vision"
-parent = "Plate-forme"
+parent = "Plateforme"
 pageRef = "/vision"
 weight = 9
 
@@ -43,7 +43,7 @@ pageRef = "/equipe"
 weight = 15
 
 [[main]]
-name = "Procédures Standardisées d'Opération"
+name = "Procédures opératoires normalisées"
 parent = "Équipe"
 pageRef = "/equipe/procedures-standardisees-operation"
 weight = 1

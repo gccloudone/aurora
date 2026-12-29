@@ -33,12 +33,12 @@ Voici une liste de référence rapide des acronymes courants utilisés dans l'en
 | CNP          | Plateforme infonuagique native                          |
 | CONOPS       | Concept d'opérations                                    |
 | CSI          | Interface de stockage de conteneur                      |
-| CSP          | Fournisseur de services infonuagiques                   |
+| FSI          | Fournisseur de services infonuagiques                   |
 | CVE          | Vulnérabilités et expositions communes                  |
 | DevSecOps    | Développement, sécurité et opérations                   |
 | DX           | Expérience développeur                                  |
 | EKS          | Elastic Kubernetes Service (AWS)                        |
-| Environments | Regroupe vos cibles de déploiement en groupes           |
+| Environnements | Regroupe vos cibles de déploiement en groupes         |
 | ESLZ         | Zone d'atterrissage à l'échelle de l'entreprise         |
 | FIPS         | Federal Information Processing Standard                  |
 | GCP          | Google Cloud Platform                                   |
@@ -66,11 +66,11 @@ Voici une liste de référence rapide des acronymes courants utilisés dans l'en
 | SIEM         | Gestion des informations et des événements de sécurité  |
 | SLA          | Entente de niveau de service                            |
 | SOC          | Centre des opérations de sécurité                       |
-| SSC          | Services partagés Canada                                |
-| TAG          | Groupe consultatif technique                            |
+| SPC          | Services partagés Canada                                |
+| GCT          | Groupe consultatif technique                            |
 | TBS          | Secrétariat du Conseil du Trésor du Canada              |
 | UX           | Expérience utilisateur                                  |
 | VCAP         | Point d'accès infonuagique virtuel                      |
 | VSTS         | Visual Studio Team Services                             |
-| Worker       | Machines pouvant exécuter des tâches                    |
+| Nœud de travail | Machines pouvant exécuter des tâches                 |
 | YAML         | Yet Another Markup Language                             |
